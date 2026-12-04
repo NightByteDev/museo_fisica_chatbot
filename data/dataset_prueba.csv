@@ -1,0 +1,61 @@
+texto,intencion
+"Buenas tardes, ¿me das la bienvenida a la sala?",saludo
+"Hola, apenas voy llegando a la exhibición",saludo
+"Qué tal, ¿me puedes atender como guía del museo?",saludo
+"Buenos días, quisiera comenzar a explorar los temas",saludo
+"Hola, vengo a conocer la galería de física",saludo
+"Gracias por la visita guiada, ya me retiro",despedida
+"Hasta luego, no tengo más preguntas por el momento",despedida
+"Adiós guía, muchas gracias por tus respuestas",despedida
+"Con esto termino mi recorrido, nos vemos después",despedida
+"Muchas gracias, fue un gusto aprender aquí, hasta pronto",despedida
+"¿Qué temas forman parte de esta exhibición?",exploracion_sala
+"¿Sobre qué ramas de la física me puedes hablar?",exploracion_sala
+"Dime qué secciones puedo visitar en esta galería",exploracion_sala
+"¿Cuál es el contenido temático de tu guía?",exploracion_sala
+"¿Qué fenómenos o conceptos tienes registrados?",exploracion_sala
+"¿Qué significa el concepto de trabajo mecánico?",definicion_concepto
+"Explícame qué es la dualidad onda-partícula",definicion_concepto
+"¿Cuál es el significado de potencia eléctrica?",definicion_concepto
+"Define qué es el horizonte de sucesos",definicion_concepto
+"¿Qué es la radiación electromagnética?",definicion_concepto
+"¿Cómo se origina una onda sonora o electromagnética?",como_funciona
+"¿De qué manera se libera energía en una reacción nuclear?",como_funciona
+"¿Por qué se desvía la luz al pasar por un prisma?",como_funciona
+"¿Cómo se genera electricidad mediante inducción electromagnética?",como_funciona
+"¿De qué forma colapsa una estrella masiva?",como_funciona
+"¿Qué fórmula se usa para calcular la aceleración media?",formula_matematica
+"Dime la ecuación matemática de la ley de Hooke",formula_matematica
+"¿Cómo se expresa la fórmula de la densidad?",formula_matematica
+"¿Cuál es la ecuación de la energía mecánica total?",formula_matematica
+"Muéstrame la fórmula para calcular la frecuencia de una onda",formula_matematica
+"¿En qué herramientas tecnológicas se usa el magnetismo?",aplicacion_tecnologica
+"¿Para qué sirve el estudio de la óptica en medicina?",aplicacion_tecnologica
+"¿Qué aplicaciones reales tienen los paneles fotovoltaicos?",aplicacion_tecnologica
+"¿Dónde se aprovecha la mecánica clásica en la robótica?",aplicacion_tecnologica
+"¿Cómo se aplica la física de partículas en los hospitales?",aplicacion_tecnologica
+"¿Quién enunció el principio de exclusión en mecánica cuántica?",historia_cientifico
+"¿Qué científico descubrió los rayos X?",historia_cientifico
+"¿A quién se le debe la ley de elasticidad de los resortes?",historia_cientifico
+"¿Quién investigó la caída libre desde planos inclinados?",historia_cientifico
+"¿Qué físico propuso la constante fundamental de la acción cuántica?",historia_cientifico
+"¿Qué diferencia hay entre rapidez y velocidad vectorial?",comparacion_conceptos
+"Compara la conducción térmica con la radiación térmica",comparacion_conceptos
+"¿En qué se distinguen la frecuencia y la longitud de onda?",comparacion_conceptos
+"¿Cuál es la diferencia entre un protón y un neutrón?",comparacion_conceptos
+"¿En qué se diferencian la física teórica y la física experimental?",comparacion_conceptos
+"Cuéntame un dato curioso sobre la termodinámica",experimento_curiosidad
+"¿En qué consistió el experimento de Young con la luz?",experimento_curiosidad
+"Háblame de alguna paradoja interesante de la física moderna",experimento_curiosidad
+"Dime una curiosidad sobre los superconductores",experimento_curiosidad
+"¿Qué experimento famoso demostró la presión atmosférica?",experimento_curiosidad
+"¿Me das un ejemplo sencillo para entenderlo?",profundizar_ejemplo
+"Explícalo de una manera más simple por favor",profundizar_ejemplo
+"¿Puedes profundizar un poco más en lo que dijiste?",profundizar_ejemplo
+"Ponme un caso cotidiano donde ocurra eso",profundizar_ejemplo
+"No lo comprendí del todo, ¿me das otra explicación?",profundizar_ejemplo
+"¿Cómo se prepara un pastel de chocolate casero?",fuera_de_dominio
+"¿Cuál es la función de las mitocondrias en la célula?",fuera_de_dominio
+"Dime el resultado del partido de ayer",fuera_de_dominio
+"¿Qué ruta de metro tomo para llegar al centro histórico?",fuera_de_dominio
+"Escríbeme un poema romántico de cuatro versos",fuera_de_dominio

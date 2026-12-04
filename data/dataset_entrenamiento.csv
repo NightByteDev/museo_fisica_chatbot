@@ -1,0 +1,241 @@
+texto,intencion
+"Hola, buenas tardes, ¿me puedes guiar por la sala?",saludo
+"Qué tal, acabo de entrar a la exhibición de física",saludo
+"Buenos días, busco información sobre los temas del museo",saludo
+"Hola guía, ¿estás disponible para responder unas dudas?",saludo
+"Hey, buenas, vengo a recorrer la sala de física",saludo
+"Saludos, me gustaría empezar mi visita guiada",saludo
+"Hola, ¿cómo estás? Quiero aprender algo de física hoy",saludo
+"Buenas noches, ¿todavía puedo hacer consultas en esta exhibición?",saludo
+"Qué onda, necesito ayuda para entender las muestras de esta zona",saludo
+"Hola, vengo con mi equipo a explorar la galería científica",saludo
+"Buen día, ¿tú eres el asistente virtual de la sala?",saludo
+"Hola, mucho gusto, quisiera iniciar el recorrido",saludo
+"Buenas tardes, me interesa conocer los experimentos de aquí",saludo
+"Qué tal guía, ¿podemos comenzar con la explicación?",saludo
+"Hola, estoy visitando el museo y tengo curiosidad por esta área",saludo
+"Saludos cordiales, quisiera hacerte unas preguntas de física",saludo
+"Buenas, ¿me orientas un poco antes de empezar?",saludo
+"Hola amigo, vengo a ver qué hay de interesante en física",saludo
+"Muy buenos días, listo para aprender sobre ciencia",saludo
+"Hola, acabo de llegar a la sección de mecánica y cuántica",saludo
+"Muchas gracias por toda la información, hasta luego",despedida
+"Ya me quedó todo claro, nos vemos pronto",despedida
+"Eso sería todo por hoy, gracias por guiarme",despedida
+"Me retiro de la sala, excelente explicación",despedida
+"Adiós, fue muy interesante recorrer la exhibición contigo",despedida
+"Gracias por tu ayuda, ya terminé mi visita",despedida
+"Hasta la próxima, seguiré viendo las demás salas del museo",despedida
+"Listo, con eso concluyo mis preguntas, muchas gracias",despedida
+"Nos vemos luego, me voy muy contento con lo que aprendí",despedida
+"Chao, gracias por resolver todas mis dudas de física",despedida
+"Ya no tengo más consultas, que tengas buen día",despedida
+"Mil gracias por el recorrido virtual, hasta pronto",despedida
+"Me despido, estuvo genial la explicación de los temas",despedida
+"Hasta luego guía, voy hacia la salida del museo",despedida
+"Perfecto, ya me voy, gracias por tu paciencia",despedida
+"Que estés muy bien, doy por terminada mi sesión",despedida
+"Muchas gracias, ya cubrí todo lo que necesitaba saber",despedida
+"Nos vemos en otra ocasión, adiós",despedida
+"Terminé por hoy, agradezco mucho tu orientación",despedida
+"Sale, muchas gracias por todo, nos vemos",despedida
+"¿De qué temas de física puedo preguntarte en esta sala?",exploracion_sala
+"¿Qué exhibiciones o zonas tienen disponibles aquí?",exploracion_sala
+"Cuéntame qué abarca el recorrido de este museo",exploracion_sala
+"¿Qué conceptos científicos puedo consultar contigo?",exploracion_sala
+"¿Cuáles son las áreas principales de esta galería?",exploracion_sala
+"No sé por dónde empezar, ¿qué me puedes enseñar?",exploracion_sala
+"¿Tienen información sobre física cuántica y energía?",exploracion_sala
+"¿Qué tipo de preguntas sabes responder?",exploracion_sala
+"Muéstrame el menú de temas de la sala de física",exploracion_sala
+"¿Qué secciones componen esta exposición científica?",exploracion_sala
+"¿Sobre qué fenómenos físicos tienes información?",exploracion_sala
+"Dime qué temas cubres para saber qué preguntarte",exploracion_sala
+"¿Hay algún catálogo de conceptos que pueda explorar?",exploracion_sala
+"¿Qué tópicos de mecánica o electromagnetismo manejas?",exploracion_sala
+"Oriéntame sobre el contenido de esta exhibición",exploracion_sala
+"¿Qué temas están incluidos dentro de tu especialidad?",exploracion_sala
+"Quisiera saber qué áreas de la física se muestran aquí",exploracion_sala
+"¿Qué puedo descubrir durante mi visita a esta sala?",exploracion_sala
+"Dame una lista de los temas que dominas",exploracion_sala
+"¿Qué subtemas tiene la sala de física moderna?",exploracion_sala
+"¿Qué es exactamente un agujero negro?",definicion_concepto
+"Explícame el significado de la entropía en física",definicion_concepto
+"¿A qué se le llama superposición cuántica?",definicion_concepto
+"Define qué es un fotón y qué representa",definicion_concepto
+"¿Qué significa el concepto de inercia?",definicion_concepto
+"Quisiera saber qué es la energía cinética",definicion_concepto
+"¿Cuál es la definición de onda electromagnética?",definicion_concepto
+"¿Qué quiere decir dilatación del tiempo?",definicion_concepto
+"Dime qué es un campo magnético",definicion_concepto
+"¿Qué se entiende por efecto fotoeléctrico?",definicion_concepto
+"Explícame qué es la energía potencial gravitatoria",definicion_concepto
+"¿Qué es el entrelazamiento cuántico?",definicion_concepto
+"¿A qué llamamos frecuencia en una onda?",definicion_concepto
+"Define el término termodinámica",definicion_concepto
+"¿Qué es la masa relativista?",definicion_concepto
+"¿Qué significa que un sistema esté en equilibrio térmico?",definicion_concepto
+"Explícame qué es la gravedad según la relatividad",definicion_concepto
+"¿Qué es un cuanto de energía?",definicion_concepto
+"Dime qué significa el principio de conservación de la energía",definicion_concepto
+"¿Qué es la refracción de la luz?",definicion_concepto
+"¿Cómo se forma un agujero negro en el espacio?",como_funciona
+"¿De qué manera se transforma la energía solar en electricidad?",como_funciona
+"¿Cómo funciona un reactor de fusión nuclear?",como_funciona
+"¿Por qué ocurre el efecto fotoeléctrico cuando incide luz?",como_funciona
+"¿Cómo se propaga una onda electromagnética en el vacío?",como_funciona
+"¿De qué modo actúa la gravedad sobre la curvatura del espacio-tiempo?",como_funciona
+"¿Cómo ocurre la transferencia de calor por convección?",como_funciona
+"¿Por qué los electrones saltan de nivel energético en un átomo?",como_funciona
+"¿Cómo se genera un campo magnético a partir de corriente eléctrica?",como_funciona
+"¿De qué manera se produce la fisión de un núcleo atómico?",como_funciona
+"¿Cómo viaja la luz a través de diferentes medios materiales?",como_funciona
+"¿Por qué aumenta la entropía en un sistema aislado?",como_funciona
+"¿Cómo opera el principio de conservación del momento lineal?",como_funciona
+"¿De qué forma se mantiene un satélite en órbita alrededor de la Tierra?",como_funciona
+"¿Cómo se produce el fenómeno de interferencia cuántica?",como_funciona
+"¿Por qué se dilata el tiempo cuando un objeto viaja cerca de la velocidad de la luz?",como_funciona
+"¿Cómo se convierte la energía potencial en cinética durante una caída libre?",como_funciona
+"¿De qué manera interactúan dos partículas entrelazadas?",como_funciona
+"¿Cómo funciona el aislamiento térmico para frenar la pérdida de calor?",como_funciona
+"¿Por qué los metales conducen mejor la electricidad que los aislantes?",como_funciona
+"¿Cuál es la fórmula de la energía cinética?",formula_matematica
+"Dime la ecuación de la segunda ley de Newton",formula_matematica
+"¿Cómo se calcula la energía potencial gravitatoria?",formula_matematica
+"¿Qué expresión matemática relaciona masa y energía en relatividad?",formula_matematica
+"Muéstrame la fórmula de la ley de Ohm",formula_matematica
+"¿Con qué ecuación se obtiene la energía de un fotón?",formula_matematica
+"¿Cuál es la expresión para calcular el trabajo mecánico?",formula_matematica
+"Dime la fórmula de la ley de gravitación universal",formula_matematica
+"¿Cómo se expresa matemáticamente el principio de incertidumbre de Heisenberg?",formula_matematica
+"¿Qué ecuación describe la primera ley de la termodinámica?",formula_matematica
+"¿Cuál es la fórmula para hallar la velocidad de una onda?",formula_matematica
+"Dime cómo calcular la potencia mecánica",formula_matematica
+"¿Qué variables intervienen en la ecuación de la fuerza centrípeta?",formula_matematica
+"Muéstrame la expresión matemática de la ley de Coulomb",formula_matematica
+"¿Cómo se calcula la cantidad de calor transferido en un cuerpo?",formula_matematica
+"¿Cuál es la ecuación del efecto fotoeléctrico de Einstein?",formula_matematica
+"Dime la fórmula de la presión hidrostática",formula_matematica
+"¿Con qué expresión se calcula el impulso mecánico?",formula_matematica
+"¿Cuál es la ecuación de Schrödinger de forma general?",formula_matematica
+"¿Cómo se obtiene matemáticamente el rendimiento térmico de una máquina?",formula_matematica
+"¿Dónde se aplica el efecto fotoeléctrico en la vida diaria?",aplicacion_tecnologica
+"¿Para qué sirve la física cuántica en la tecnología moderna?",aplicacion_tecnologica
+"¿Qué usos prácticos tiene la relatividad general hoy en día?",aplicacion_tecnologica
+"¿En qué dispositivos se aprovecha la inducción electromagnética?",aplicacion_tecnologica
+"¿Cómo se utilizan los principios de la termodinámica en motores?",aplicacion_tecnologica
+"¿Qué aplicaciones médicas tiene la física nuclear y la radiación?",aplicacion_tecnologica
+"¿Dónde vemos aplicada la conservación de la energía en ingeniería?",aplicacion_tecnologica
+"¿Para qué se usan los láseres y qué base óptica tienen?",aplicacion_tecnologica
+"¿En qué tecnologías se emplea el entrelazamiento cuántico?",aplicacion_tecnologica
+"¿Cómo ayudan las ondas electromagnéticas en las telecomunicaciones?",aplicacion_tecnologica
+"¿Qué utilidad práctica tiene estudiar los agujeros negros?",aplicacion_tecnologica
+"¿Dónde se aplican las leyes de Newton en el transporte actual?",aplicacion_tecnologica
+"¿Para qué sirven los semiconductores en la electrónica moderna?",aplicacion_tecnologica
+"¿Qué aplicaciones industriales tiene la fisión nuclear?",aplicacion_tecnologica
+"¿Cómo se usa la óptica en la fibra óptica de internet?",aplicacion_tecnologica
+"¿En qué aparatos cotidianos está presente el electromagnetismo?",aplicacion_tecnologica
+"¿Para qué se aprovecha la energía geotérmica y térmica?",aplicacion_tecnologica
+"¿Qué impacto tiene la computación cuántica en la seguridad informática?",aplicacion_tecnologica
+"¿Dónde se aplica el principio de Bernoulli en la aviación?",aplicacion_tecnologica
+"¿Cómo se utiliza la espectroscopía en la astronomía moderna?",aplicacion_tecnologica
+"¿Quién propuso la teoría de la relatividad general?",historia_cientifico
+"¿Qué científico descubrió el efecto fotoeléctrico?",historia_cientifico
+"¿Quién formuló las tres leyes fundamentales del movimiento?",historia_cientifico
+"¿A quién se le atribuye el principio de incertidumbre cuántica?",historia_cientifico
+"¿Qué físico planteó la ecuación de onda de la mecánica cuántica?",historia_cientifico
+"¿Quién unificó la electricidad y el magnetismo en cuatro ecuaciones?",historia_cientifico
+"¿Qué científico introdujo la idea de los cuantos de energía?",historia_cientifico
+"¿Quién descubrió la inducción electromagnética?",historia_cientifico
+"¿Qué aportación histórica hizo Galileo Galilei a la mecánica?",historia_cientifico
+"¿Quién desarrolló el modelo atómico con niveles cuantizados?",historia_cientifico
+"¿Qué científica fue pionera en el estudio de la radiactividad?",historia_cientifico
+"¿Quién demostró experimentalmente las ondas electromagnéticas?",historia_cientifico
+"¿Qué físico formuló las leyes de la termodinámica sobre máquinas térmicas?",historia_cientifico
+"¿A quién debemos la ley de gravitación universal?",historia_cientifico
+"¿Quién propuso la dualidad onda-partícula para la materia?",historia_cientifico
+"¿Qué papel jugó Richard Feynman en la electrodinámica cuántica?",historia_cientifico
+"¿Quién predijo teóricamente la radiación de los agujeros negros?",historia_cientifico
+"¿Qué científico enunció la ley de conservación de la carga y la corriente?",historia_cientifico
+"¿Quién fue el creador de la pila eléctrica y pionero en electricidad?",historia_cientifico
+"¿Qué físico descubrió el electrón mediante tubos de rayos catódicos?",historia_cientifico
+"¿Qué diferencia hay entre fisión nuclear y fusión nuclear?",comparacion_conceptos
+"¿En qué se distinguen el calor y la temperatura?",comparacion_conceptos
+"Compara la mecánica clásica con la física cuántica",comparacion_conceptos
+"¿Cuál es la diferencia entre masa y peso?",comparacion_conceptos
+"¿En qué se diferencian la energía cinética y la energía potencial?",comparacion_conceptos
+"Dime la diferencia entre corriente alterna y corriente continua",comparacion_conceptos
+"¿Qué distingue a una onda mecánica de una onda electromagnética?",comparacion_conceptos
+"¿En qué se diferencia la relatividad especial de la relatividad general?",comparacion_conceptos
+"Compara el comportamiento de una partícula y una onda",comparacion_conceptos
+"¿Cuál es la diferencia entre velocidad y aceleración?",comparacion_conceptos
+"¿En qué se distinguen un conductor eléctrico y un aislante?",comparacion_conceptos
+"¿Qué diferencia existe entre reflexión y refracción de la luz?",comparacion_conceptos
+"Compara la energía renovable con la energía nuclear",comparacion_conceptos
+"¿En qué se diferencian el trabajo y la potencia en física?",comparacion_conceptos
+"¿Cuál es la diferencia entre un fotón y un electrón?",comparacion_conceptos
+"¿Qué distingue a la entropía de la entalpía?",comparacion_conceptos
+"¿En qué se diferencian el campo eléctrico y el campo magnético?",comparacion_conceptos
+"Compara un agujero negro estelar con uno supermasivo",comparacion_conceptos
+"¿Cuál es la diferencia entre interferencia constructiva y destructiva?",comparacion_conceptos
+"¿En qué se distinguen la fuerza gravitatoria y la fuerza electromagnética?",comparacion_conceptos
+"Explícame el experimento mental del gato de Schrödinger",experimento_curiosidad
+"Cuéntame qué demostró el experimento de la doble rendija",experimento_curiosidad
+"¿Cuál es algún dato curioso sobre los agujeros negros?",experimento_curiosidad
+"Háblame del experimento de la lámina de oro de Rutherford",experimento_curiosidad
+"¿Qué paradoja famosa existe sobre los viajes cercanos a la velocidad de la luz?",experimento_curiosidad
+"Dime una curiosidad sorprendente sobre la física cuántica",experimento_curiosidad
+"¿En qué consistió el experimento de Michelson y Morley?",experimento_curiosidad
+"Cuéntame algo fascinante sobre la velocidad de la luz",experimento_curiosidad
+"¿Qué ocurre en la paradoja de los gemelos de Einstein?",experimento_curiosidad
+"Explícame el experimento del péndulo de Foucault",experimento_curiosidad
+"¿Hay algún hecho curioso sobre el cero absoluto de temperatura?",experimento_curiosidad
+"Cuéntame qué descubrió el experimento de Millikan de la gota de aceite",experimento_curiosidad
+"Dime un dato asombroso sobre el tamaño de los átomos",experimento_curiosidad
+"¿Qué experimento comprobó la curvatura de la luz durante un eclipse?",experimento_curiosidad
+"Háblame de alguna curiosidad sobre la antimateria",experimento_curiosidad
+"¿En qué consiste el experimento del cubo de Newton?",experimento_curiosidad
+"Cuéntame un fenómeno extraño del entrelazamiento cuántico",experimento_curiosidad
+"¿Qué dato curioso existe sobre la gravedad en otros planetas?",experimento_curiosidad
+"Explícame el experimento mental del ascensor de Einstein",experimento_curiosidad
+"Dime algo sorprendente sobre la energía oscura o el vacío cuántico",experimento_curiosidad
+"No me quedó muy claro, ¿me das un ejemplo cotidiano?",profundizar_ejemplo
+"¿Puedes explicarlo con palabras más sencillas?",profundizar_ejemplo
+"Dame un caso práctico de la vida real para entenderlo mejor",profundizar_ejemplo
+"Profundiza un poco más en ese concepto por favor",profundizar_ejemplo
+"¿Me pones una analogía fácil de imaginar?",profundizar_ejemplo
+"Suena complejo, ¿cómo lo vería en algo de todos los días?",profundizar_ejemplo
+"¿Puedes ampliar esa explicación con más detalles?",profundizar_ejemplo
+"No entendí bien esa parte, explícamela de otra forma",profundizar_ejemplo
+"Dame un ejemplo numérico o visual de eso",profundizar_ejemplo
+"¿Podrías darme más contexto sobre lo que acabas de decir?",profundizar_ejemplo
+"Quiero saber más a fondo sobre ese mismo tema",profundizar_ejemplo
+"¿Cómo le explicarías ese fenómeno a alguien que no sabe física?",profundizar_ejemplo
+"Ponme un ejemplo concreto para terminar de comprenderlo",profundizar_ejemplo
+"Desarrolla un poco más esa idea, me interesa mucho",profundizar_ejemplo
+"¿Hay alguna situación común donde pase exactamente eso?",profundizar_ejemplo
+"Aclárame mejor ese punto con un ejemplo simple",profundizar_ejemplo
+"¿Me puedes dar otro ejemplo distinto al anterior?",profundizar_ejemplo
+"Explícalo paso a paso para que sea más fácil de seguir",profundizar_ejemplo
+"Dame un detalle adicional sobre ese fenómeno físico",profundizar_ejemplo
+"¿Cómo se observa eso en un objeto común de la casa?",profundizar_ejemplo
+"¿Cuál es la capital de Francia y cuántos habitantes tiene?",fuera_de_dominio
+"Dame una receta fácil para preparar pasta Alfredo",fuera_de_dominio
+"¿Quién ganó el último mundial de fútbol?",fuera_de_dominio
+"Ayúdame a escribir un código en Python para ordenar una lista",fuera_de_dominio
+"¿Cómo está el clima hoy en la Ciudad de México?",fuera_de_dominio
+"¿Qué síntomas tiene una gripe común y qué medicina tomar?",fuera_de_dominio
+"Cuéntame un chiste bueno para reírme un rato",fuera_de_dominio
+"¿En qué año terminó la Segunda Guerra Mundial?",fuera_de_dominio
+"¿Cómo funciona la fotosíntesis en las plantas verdes?",fuera_de_dominio
+"Recomiéndame una película de terror en Netflix",fuera_de_dominio
+"¿Cuál es la estructura química del ADN humano?",fuera_de_dominio
+"Dime qué hora es en este momento",fuera_de_dominio
+"¿Cómo puedo mejorar mi currículum para conseguir trabajo?",fuera_de_dominio
+"¿Qué ingredientes lleva el guacamole tradicional?",fuera_de_dominio
+"Explícame cómo funciona la bolsa de valores y las acciones",fuera_de_dominio
+"¿Cuántos huesos tiene el cuerpo humano adulto?",fuera_de_dominio
+"Traduce esta frase del español al inglés por favor",fuera_de_dominio
+"¿Qué equipos juegan hoy en la liga mexicana?",fuera_de_dominio
+"Dame consejos para cuidar un perro cachorro en casa",fuera_de_dominio
+"¿Quién escribió la novela Cien años de soledad?",fuera_de_dominio
